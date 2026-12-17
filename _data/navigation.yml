@@ -49,6 +49,8 @@ main:
       description: "An introduction to BioEmu, from AlphaFold to conformational ensemble prediction."
       url: "#bioemu-talk"
     browse:
+      - title: "Advanced Machine Learning: Modern Generative Models"
+        url: "#advanced-machine-learning"
       - title: "Introduction to PAC-Bayes"
         url: "#intro-pac-bayes"
       - title: "Debate on Approximate Inference in Bayesian Neural Networks"
