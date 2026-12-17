@@ -1145,6 +1145,26 @@ Survival analysis is an established framework for analyzing time-to-event data, 
 
 
 
+<a id="advanced-machine-learning" class="anchor-offset"></a>
+
+<div style="margin-bottom: 2em;">
+  <div style="display:flex; align-items:flex-start; gap:0.8em;">
+    <img src="/assets/images/talks/advanced-machine-learning-diffusion.png"
+         alt=""
+         width="50" height="50" style="width:50px; height:50px; object-fit:cover; border-radius:6px; flex-shrink:0; margin-top:6px;">
+    <div class="entry-body">
+      <h3 style="margin-top:0; margin-bottom:0.1em;">
+        Advanced Machine Learning: Modern Generative Models
+      </h3>
+      <span class="small-caps">mayo clinic radiation oncology physics lectures</span>
+      <p style="margin-top:0.6em;" class="text-justify">
+        This lecture introduces generative models through variational autoencoders and the probabilistic ideas behind them. It then explains how diffusion models learn to generate data by reversing a gradual noising process.
+        View the <a href="/files/Advanced_Machine_Learning_Updated_Presentation.pdf" target="_blank">slides</a>.
+      </p>
+    </div>
+  </div>
+</div>
+
 <a id="intro-to-dl" class="anchor-offset"></a>
 
 <div style="margin-bottom: 2em;">
